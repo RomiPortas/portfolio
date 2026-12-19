@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eColors — Caso de estudio por Romi</title>
+  <meta name="description" content="Plataforma SaaS de e-commerce para pinturerías: gestión de productos, marca y venta online, incluyendo productos tintométricos y configuración de color.">
+  <meta name="author" content="Romi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="eColors — Caso de estudio por Romi">
+  <meta property="og:description" content="Plataforma SaaS de e-commerce para pinturerías: gestión de productos, marca y venta online, incluyendo productos tintométricos y configuración de color.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../../assets/icons/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body id="top">
+  <!-- Pure CSS state toggles for theme (Light/Dark) and mobile navigation -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Cambiar tema">
+  <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Abrir menú">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Romi<span class="accent-dot">.</span></a>
+
+      <nav class="nav-primary" aria-label="Primary">
+        <a href="../index.html" class="link-underline">Inicio</a>
+        <a href="work.html" class="link-underline" aria-current="page">Proyectos</a>
+        <a href="about.html" class="link-underline">Sobre mí</a>
+        <a href="contact.html" class="link-underline">Contacto</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+          <a href="../../pages/ecolors.html" hreflang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="ecolors.html" hreflang="es" aria-current="true">ES</a>
+        </div>
+        <span class="controls-divider" aria-hidden="true"></span>
+        <label for="theme-toggle" class="theme-switch" title="Cambiar tema" aria-label="Cambiar tema">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+      </div>
+
+      <label for="menu-toggle" class="label menu-toggle-btn">
+        <span class="label-open">Menú</span>
+        <span class="label-close">Cerrar</span>
+      </label>
+    </div>
+
+    <div class="mobile-nav">
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile">
+          <a href="../index.html">Inicio</a>
+          <a href="work.html" aria-current="page">Proyectos</a>
+          <a href="about.html">Sobre mí</a>
+          <a href="contact.html">Contacto</a>
+        </nav>
+        <div class="mobile-nav-controls">
+          <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+          <a href="../../pages/ecolors.html" hreflang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="ecolors.html" hreflang="es" aria-current="true">ES</a>
+        </div>
+          <label for="theme-toggle" class="theme-switch" title="Cambiar tema" aria-label="Cambiar tema">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-main">
+    <header class="case-header">
+      <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol class="label">
+        <li>
+          <a href="../index.html" class="link-underline">Inicio</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+        </li>
+        <li>
+          <a href="work.html" class="link-underline">Proyectos</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+        </li>
+        <li>
+          <span aria-current="page">eColors</span>
+        </li>
+      </ol>
+    </nav>
+        <a href="work.html" class="label link-underline case-back">← Volver a proyectos</a>
+
+        <div class="case-hero-row">
+          <div>
+            <p class="label">01 — Caso de estudio</p>
+            <h1 class="case-title">eColors</h1>
+          </div>
+          <dl class="case-meta-dl">
+            <div>
+              <dt class="label">Categoría</dt>
+              <dd>Diseño de Producto / UX-UI / E-commerce</dd>
+            </div>
+            <div>
+              <dt class="label">Año</dt>
+              <dd>[ADD YEAR]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <p class="case-summary">eColors permite a las pinturerías vender online, incluyendo lo que ningún e-commerce genérico resuelve bien: los productos tintométricos, donde un producto se convierte en miles de variantes de color.</p>
+
+        <div class="case-cover">
+          <img src="../../assets/images/ecolors.jpg" alt="eColors cover" width="1600" height="1104">
+        </div>
+      </div>
+    </header>
+
+    <div class="container case-layout">
+      <nav class="case-nav" aria-label="Case study sections">
+        <details class="case-nav-details">
+          <summary class="label">Caso de estudio ↓</summary>
+          <ol class="case-nav-list">
+              <li><a href="#overview" class="label">01 Resumen</a></li>
+              <li><a href="#context" class="label">02 Contexto</a></li>
+              <li><a href="#problem" class="label">03 Problema</a></li>
+              <li><a href="#research" class="label">04 Investigación</a></li>
+              <li><a href="#insights" class="label">05 Insights</a></li>
+              <li><a href="#solution" class="label">06 Solución</a></li>
+              <li><a href="#ui" class="label">07 UI</a></li>
+              <li><a href="#prototype" class="label">08 Prototipo</a></li>
+              <li><a href="#results" class="label">09 Resultados</a></li>
+              <li><a href="#learnings" class="label">10 Aprendizajes</a></li>
+          </ol>
+        </details>
+        <div class="case-nav-desktop">
+          <ol class="case-nav-list">
+              <li><a href="#overview" class="label">01 Resumen</a></li>
+              <li><a href="#context" class="label">02 Contexto</a></li>
+              <li><a href="#problem" class="label">03 Problema</a></li>
+              <li><a href="#research" class="label">04 Investigación</a></li>
+              <li><a href="#insights" class="label">05 Insights</a></li>
+              <li><a href="#solution" class="label">06 Solución</a></li>
+              <li><a href="#ui" class="label">07 UI</a></li>
+              <li><a href="#prototype" class="label">08 Prototipo</a></li>
+              <li><a href="#results" class="label">09 Resultados</a></li>
+              <li><a href="#learnings" class="label">10 Aprendizajes</a></li>
+          </ol>
+        </div>
+      </nav>
+
+      <div>
+        <!-- 01 Overview -->
+        <section id="overview" class="case-block">
+          <header class="case-block-header">
+            <span class="label">01</span>
+            <h2>Resumen</h2>
+          </header>
+          <dl class="overview-grid">
+            <div>
+              <dt class="label">Rol</dt>
+              <dd>Diseñadora UX/UI</dd>
+            </div>
+            <div>
+              <dt class="label">Tipo de proyecto</dt>
+              <dd>Producto SaaS · E-commerce B2B2C</dd>
+            </div>
+            <div>
+              <dt class="label">Duración</dt>
+              <dd>[AGREGAR DURACIÓN]</dd>
+            </div>
+            <div>
+              <dt class="label">Equipo</dt>
+              <dd>[AGREGAR EQUIPO]</dd>
+            </div>
+            <div>
+              <dt class="label">Responsabilidades</dt>
+              <dd>
+                <ul>
+                  <li>UX Research</li>
+                  <li>Arquitectura de información</li>
+                  <li>Flujos de usuario</li>
+                  <li>Diseño UI</li>
+                  <li>Design System</li>
+                  <li>Prototipado</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt class="label">Herramientas</dt>
+              <dd>
+                <ul>
+                  <li>Figma</li>
+                  <li>FigJam</li>
+                  <li>[AGREGAR HERRAMIENTA]</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- 02 Context -->
+        <section id="context" class="case-block">
+          <header class="case-block-header">
+            <span class="label">02</span>
+            <h2>Contexto</h2>
+          </header>
+          <div class="context-grid">
+            <div class="context-card">
+              <h3 class="label">Contexto de negocio</h3>
+              <p>Las pinturerías necesitan vender online sin renunciar a cómo funciona realmente su catálogo. La plataforma se vende a las tiendas y cada tienda atiende a sus clientes.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Contexto de usuario</h3>
+              <p>Dos audiencias: dueños y personal que configuran el catálogo, y clientes finales que compran pintura y eligen color.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Contexto de diseño</h3>
+              <p>Un mismo sistema debe mantenerse coherente entre la marca de cada tienda, el admin y la tienda pública.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 Problem -->
+        <section id="problem" class="case-block">
+          <header class="case-block-header">
+            <span class="label">03</span>
+            <h2>Problema</h2>
+          </header>
+          <ul class="chain-list">
+            <li class="chain-row">
+              <div><p class="label">Observación</p><p class="chain-value">La configuración de color aparece al mismo nivel que la elección del producto.</p></div>
+              <div><p class="label">Evidencia</p><p class="chain-value">[AGREGAR EVIDENCIA DE USABILIDAD]</p></div>
+              <div><p class="label">Impacto</p><p class="chain-value">Dudas antes de agregar al carrito.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Observación</p><p class="chain-value">La carga de catálogo pide todo de una sola vez.</p></div>
+              <div><p class="label">Evidencia</p><p class="chain-value">[AGREGAR FEEDBACK DE ADMIN]</p></div>
+              <div><p class="label">Impacto</p><p class="chain-value">Onboarding lento para nuevas tiendas.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Observación</p><p class="chain-value">El color se muestra como nombre y código, no como decisión.</p></div>
+              <div><p class="label">Evidencia</p><p class="chain-value">[AGREGAR EVIDENCIA]</p></div>
+              <div><p class="label">Impacto</p><p class="chain-value">Baja confianza en la compra.</p></div>
+            </li>
+          </ul>
+          <blockquote class="statement-quote">
+            <p class="label">Definición del problema</p>
+            <p>Comprar pintura tintométrica online exige una decisión que normalmente se toma en el local, con muestras físicas y asesoramiento.</p>
+          </blockquote>
+          <p class="hmw-line"><span class="label">Cómo podríamos</span>¿Cómo podríamos hacer que elegir un color online se sienta tan seguro como elegirlo en el local?</p>
+        </section>
+
+        <!-- 04 Research -->
+        <section id="research" class="case-block">
+          <header class="case-block-header">
+            <span class="label">04</span>
+            <h2>Investigación</h2>
+          </header>
+          <div class="research-grid">
+            <div>
+              <p class="label mb-4">Entrevistas</p>
+              <p class="text-sm muted">[AGREGAR CANTIDAD DE ENTREVISTAS]</p>
+              <p class="text-sm muted">[AGREGAR PERFILES]</p>
+              <ul class="mt-4 text-sm">
+                <li>— Confianza en el color</li>
+                <li>— Cantidad y rendimiento</li>
+                <li>— El personal como asesor</li>
+                <li>— Esfuerzo de mantener el catálogo</li>
+              </ul>
+              <p class="research-quote">[AGREGAR CITA DE ENTREVISTA]</p>
+            </div>
+            <div>
+              <p class="label mb-4">Análisis competitivo</p>
+              <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>[COMPETIDOR 1]</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>[COMPETIDOR 2]</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>[COMPETIDOR 3]</span></li>
+            </ul>
+              <ul class="dash-list mt-4">
+              <li><span class="dash" aria-hidden="true">—</span><span>Selectores de color separados del producto</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Calculadoras escondidas en páginas secundarias</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Plantillas de e-commerce genéricas</span></li>
+            </ul>
+              <ul class="dash-list mt-4">
+              <li><span class="dash" aria-hidden="true">—</span><span>Tratar el color como un paso del flujo, no como un filtro</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Traer el cálculo a la página de producto</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Permitir que cada tienda conserve su identidad</span></li>
+            </ul>
+            </div>
+            <div>
+              <p class="label mb-4">Flujos de usuario</p>
+              <ul class="flow-list">
+                <li>Actual: catálogo → producto → lista de colores → carrito</li>
+                <li>Mejorado: catálogo → producto → paso de color guiado → cantidad → carrito</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-4">Puntos de fricción</p>
+              <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Demasiadas opciones visibles a la vez</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Sin feedback de cómo se verá el color</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Relación poco clara entre producto, terminación y color</span></li>
+            </ul>
+            </div>
+          </div>
+          <div class="mt-12">
+            <p class="label mb-5">Hallazgos</p>
+            <ol class="findings-grid">
+              <li>
+                <span class="label">01</span>
+                <p>El color se decide antes que el producto, no después.</p>
+              </li>
+              <li>
+                <span class="label">02</span>
+                <p>La cantidad genera ansiedad, no es solo un campo numérico.</p>
+              </li>
+              <li>
+                <span class="label">03</span>
+                <p>Las tiendas necesitan control sobre su marca.</p>
+              </li>
+              <li>
+                <span class="label">04</span>
+                <p>[AGREGAR HALLAZGO]</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 05 Insights -->
+        <section id="insights" class="case-block">
+          <header class="case-block-header">
+            <span class="label">05</span>
+            <h2>Insights</h2>
+          </header>
+          <ul class="chain-list">
+            <li class="chain-row">
+              <div><p class="label">Hallazgo</p><p class="chain-value">Cuesta entender la configuración del producto.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">Se necesita divulgación progresiva en vez de todas las opciones juntas.</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value chain-value--accent">Separar la elección del producto de la configuración de color.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Hallazgo</p><p class="chain-value">Los códigos de color dicen poco sin contexto.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">El color necesita representación visual y comparativa.</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value chain-value--accent">Diseñar un paso de color con preview, familias y vistos recientemente.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Hallazgo</p><p class="chain-value">Los admins abandonan formularios largos.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">La configuración es un proceso, no un formulario.</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value chain-value--accent">Dividir la carga de catálogo en etapas retomables.</p></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 06 Solution -->
+        <section id="solution" class="case-block">
+          <header class="case-block-header">
+            <span class="label">06</span>
+            <h2>Solución</h2>
+          </header>
+          <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Tienda: catálogo, producto, paso de color, carrito, checkout</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Admin: catálogo, sistemas de color, marca, órdenes</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Design system compartido entre ambas superficies</span></li>
+            </ul>
+          <ul class="chain-list mt-10">
+            <li class="chain-row">
+              <div><p class="label">Antes</p><p class="chain-value">Una página de producto con todas las variantes listadas.</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value">Dividir la decisión en producto → terminación → color.</p></div>
+              <div><p class="label">Después</p><p class="chain-value chain-value--accent">Una secuencia guiada con una decisión por paso.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Antes</p><p class="chain-value">Color mostrado solo como código y nombre.</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value">Agregar muestra grande, agrupación por familia y comparación.</p></div>
+              <div><p class="label">Después</p><p class="chain-value chain-value--accent">El color se vuelve visual y explorable.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Antes</p><p class="chain-value">[ANTES]</p></div>
+              <div><p class="label">Decisión de diseño</p><p class="chain-value">[DECISIÓN]</p></div>
+              <div><p class="label">Después</p><p class="chain-value chain-value--accent">[DESPUÉS]</p></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 07 UI -->
+        <section id="ui" class="case-block">
+          <header class="case-block-header">
+            <span class="label">07</span>
+            <h2>UI</h2>
+          </header>
+          <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Claridad sobre densidad</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Una decisión por paso</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>UI neutra, producto protagonista</span></li>
+            </ul>
+          <div class="ui-grid">
+            <div>
+              <p class="label mb-4">Tokens</p>
+              <dl class="tokens-list">
+                <div class="tokens-row">
+                  <dt>Color</dt>
+                  <dd>Primario personalizable, superficies neutras, estados semánticos</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Tipografía</dt>
+                  <dd>Display / Título / Cuerpo / Caption</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Espaciado</dt>
+                  <dd>Escala base 4pt</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Radios</dt>
+                  <dd>2 / 4 / 8</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Elevación</dt>
+                  <dd>Solo dos niveles</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Motion</dt>
+                  <dd>120ms / 240ms / 400ms</dd>
+                </div>
+              </dl>
+            </div>
+            <div>
+              <p class="label mb-4">Componentes</p>
+              <ul class="tag-list">
+                <li class="tag-outline">Botones</li>
+                <li class="tag-outline">Inputs</li>
+                <li class="tag-outline">Card de producto</li>
+                <li class="tag-outline">Muestra de color</li>
+                <li class="tag-outline">Selector</li>
+                <li class="tag-outline">Navegación</li>
+                <li class="tag-outline">Modal</li>
+                <li class="tag-outline">Stepper de cantidad</li>
+              </ul>
+              <p class="label mt-8 mb-4">Estados</p>
+              <ul class="tag-list">
+                <li class="tag-solid">Default</li>
+                <li class="tag-solid">Hover</li>
+                <li class="tag-solid">Active</li>
+                <li class="tag-solid">Focus</li>
+                <li class="tag-solid">Disabled</li>
+                <li class="tag-solid">Error</li>
+                <li class="tag-solid">Success</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-3">Tipografía</p>
+              <p class="muted">Tres niveles de jerarquía mantienen legible un catálogo largo.</p>
+            </div>
+            <div>
+              <p class="label mb-3">Color</p>
+              <p class="muted">La marca de la tienda vive en la capa de acento; la UI se mantiene neutra para que el color de la pintura se lea real.</p>
+            </div>
+          </div>
+          <div class="mt-10">
+            <p class="label mb-3">Responsive</p>
+            <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Desktop 1440</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Tablet 768–1024</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Mobile 375–430</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 08 Prototype -->
+        <section id="prototype" class="case-block">
+          <header class="case-block-header">
+            <span class="label">08</span>
+            <h2>Prototipo</h2>
+          </header>
+          <ul class="prototype-grid">
+            <li class="prototype-card">
+              <div class="prototype-placeholder">
+                <span class="label">[AGREGAR PROTOTIPO]</span>
+              </div>
+              <p>Flujo de configuración de color</p>
+            </li>
+            <li class="prototype-card">
+              <div class="prototype-placeholder">
+                <span class="label">[AGREGAR PROTOTIPO]</span>
+              </div>
+              <p>Configuración de catálogo</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 09 Results -->
+        <section id="results" class="case-block">
+          <header class="case-block-header">
+            <span class="label">09</span>
+            <h2>Resultados</h2>
+          </header>
+          <p class="max-w-xl muted">Solo resultados cualitativos — sin métricas disponibles.</p>
+          <div class="results-stack">
+            <div class="result-placeholder">
+              <span class="label">[AGREGAR CAPTURA FINAL]</span>
+            </div>
+            <div class="result-placeholder">
+              <span class="label">[AGREGAR RESULTADO]</span>
+            </div>
+            <div class="result-placeholder">
+              <span class="label">[AGREGAR COMPARATIVA]</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10 Learnings -->
+        <section id="learnings" class="case-block">
+          <header class="case-block-header">
+            <span class="label">10</span>
+            <h2>Aprendizajes</h2>
+          </header>
+          <div class="learnings-grid">
+            <div class="context-card">
+              <h3 class="label">Qué funcionó</h3>
+              <p>Dividir la compra en pasos explícitos simplificó un catálogo complejo.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Qué aprendí</h3>
+              <p>Pensar en sistemas rinde cuando un producto sirve a muchas marcas.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Qué haría diferente</h3>
+              <p>Validaría el paso de color antes, con la UI aún sin resolver.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Qué exploraría después</h3>
+              <p>Visualización del color en contexto: paredes, ambientes, luz real.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Next project -->
+    <div class="container next-project-band">
+      <a href="rainbow.html" class="next-project-link">
+        <p class="label">Siguiente proyecto</p>
+        <p class="next-project-title">Rainbow →</p>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Romi<span class="accent-dot">.</span></p>
+          <p class="label mt-3">Diseñadora UX/UI</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <p class="label">Navegación</p>
+          <a href="../index.html" class="link-underline">Inicio</a>
+          <a href="work.html" class="link-underline">Proyectos</a>
+          <a href="about.html" class="link-underline">Sobre mí</a>
+          <a href="contact.html" class="link-underline">Contacto</a>
+        </nav>
+
+        <div class="footer-social">
+          <p class="label">Redes</p>
+          <ul>
+            <li><a href="[ADD LINKEDIN URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a></li>
+            <li><a href="[ADD BEHANCE URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="Behance (opens in a new tab)">Behance</a></li>
+            <li><a href="[ADD GITHUB URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="GitHub (opens in a new tab)">GitHub</a></li>
+            <li><a href="mailto:[ADD EMAIL ADDRESS]" class="link-underline" aria-label="Email — Gmail">Gmail</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-controls">
+          <div>
+            <p class="label">Idioma</p>
+            <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+          <a href="../../pages/ecolors.html" hreflang="en">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="ecolors.html" hreflang="es" aria-current="true">ES</a>
+        </div>
+          </div>
+          <div>
+            <p class="label">Tema</p>
+            <label for="theme-toggle" class="theme-switch" title="Cambiar tema" aria-label="Cambiar tema">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+          </div>
+        </div>
+      </div>
+
+      <p class="label footer-copy">© 2026 Romi — Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-top" aria-label="Volver arriba">↑</a>
+</body>
+</html>

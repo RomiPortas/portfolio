@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rainbow — Case study by Romi</title>
+  <meta name="description" content="A fashion resale platform for children's clothing, designed around fast browsing, trust and short buying sessions.">
+  <meta name="author" content="Romi">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Rainbow — Case study by Romi">
+  <meta property="og:description" content="A fashion resale platform for children's clothing, designed around fast browsing, trust and short buying sessions.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/icons/favicon.ico" type="image/x-icon">
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body id="top">
+  <!-- Pure CSS state toggles for theme (Light/Dark) and mobile navigation -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Toggle colour theme">
+  <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Open menu">
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../index.html" class="brand">Romi<span class="accent-dot">.</span></a>
+
+      <nav class="nav-primary" aria-label="Primary">
+        <a href="../index.html" class="link-underline">Home</a>
+        <a href="work.html" class="link-underline" aria-current="page">Work</a>
+        <a href="about.html" class="link-underline">About</a>
+        <a href="contact.html" class="link-underline">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <div class="lang-switch" role="group" aria-label="Switch language">
+          <a href="rainbow.html" hreflang="en" aria-current="true">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="../es/pages/rainbow.html" hreflang="es">ES</a>
+        </div>
+        <span class="controls-divider" aria-hidden="true"></span>
+        <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+      </div>
+
+      <label for="menu-toggle" class="label menu-toggle-btn">
+        <span class="label-open">Menu</span>
+        <span class="label-close">Close</span>
+      </label>
+    </div>
+
+    <div class="mobile-nav">
+      <div class="container mobile-nav-inner">
+        <nav class="mobile-nav-links" aria-label="Mobile">
+          <a href="../index.html">Home</a>
+          <a href="work.html" aria-current="page">Work</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <div class="mobile-nav-controls">
+          <div class="lang-switch" role="group" aria-label="Switch language">
+          <a href="rainbow.html" hreflang="en" aria-current="true">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="../es/pages/rainbow.html" hreflang="es">ES</a>
+        </div>
+          <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="reading-progress" aria-hidden="true"></div>
+
+  <main class="site-main">
+    <header class="case-header">
+      <div class="container">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol class="label">
+        <li>
+          <a href="../index.html" class="link-underline">Home</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+        </li>
+        <li>
+          <a href="work.html" class="link-underline">Work</a>
+          <span class="crumb-sep" aria-hidden="true">/</span>
+        </li>
+        <li>
+          <span aria-current="page">Rainbow</span>
+        </li>
+      </ol>
+    </nav>
+        <a href="work.html" class="label link-underline case-back">← Back to work</a>
+
+        <div class="case-hero-row">
+          <div>
+            <p class="label">02 — Case study</p>
+            <h1 class="case-title">Rainbow</h1>
+          </div>
+          <dl class="case-meta-dl">
+            <div>
+              <dt class="label">Category</dt>
+              <dd>UX-UI / E-commerce</dd>
+            </div>
+            <div>
+              <dt class="label">Year</dt>
+              <dd>[ADD YEAR]</dd>
+            </div>
+          </dl>
+        </div>
+
+        <p class="case-summary">Rainbow is a resale marketplace for kids' clothing. Items are unique, sizes change constantly and buyers browse in short bursts — the interface has to respect all three.</p>
+
+        <div class="case-cover">
+          <img src="../assets/images/rainbow.jpg" alt="Rainbow cover" width="1600" height="1104">
+        </div>
+      </div>
+    </header>
+
+    <div class="container case-layout">
+      <nav class="case-nav" aria-label="Case study sections">
+        <details class="case-nav-details">
+          <summary class="label">Case study ↓</summary>
+          <ol class="case-nav-list">
+              <li><a href="#overview" class="label">01 Overview</a></li>
+              <li><a href="#context" class="label">02 Context</a></li>
+              <li><a href="#problem" class="label">03 Problem</a></li>
+              <li><a href="#research" class="label">04 Research</a></li>
+              <li><a href="#insights" class="label">05 Insights</a></li>
+              <li><a href="#solution" class="label">06 Solution</a></li>
+              <li><a href="#ui" class="label">07 UI</a></li>
+              <li><a href="#prototype" class="label">08 Prototype</a></li>
+              <li><a href="#results" class="label">09 Results</a></li>
+              <li><a href="#learnings" class="label">10 Learnings</a></li>
+          </ol>
+        </details>
+        <div class="case-nav-desktop">
+          <ol class="case-nav-list">
+              <li><a href="#overview" class="label">01 Overview</a></li>
+              <li><a href="#context" class="label">02 Context</a></li>
+              <li><a href="#problem" class="label">03 Problem</a></li>
+              <li><a href="#research" class="label">04 Research</a></li>
+              <li><a href="#insights" class="label">05 Insights</a></li>
+              <li><a href="#solution" class="label">06 Solution</a></li>
+              <li><a href="#ui" class="label">07 UI</a></li>
+              <li><a href="#prototype" class="label">08 Prototype</a></li>
+              <li><a href="#results" class="label">09 Results</a></li>
+              <li><a href="#learnings" class="label">10 Learnings</a></li>
+          </ol>
+        </div>
+      </nav>
+
+      <div>
+        <!-- 01 Overview -->
+        <section id="overview" class="case-block">
+          <header class="case-block-header">
+            <span class="label">01</span>
+            <h2>Overview</h2>
+          </header>
+          <dl class="overview-grid">
+            <div>
+              <dt class="label">Role</dt>
+              <dd>UX/UI Designer</dd>
+            </div>
+            <div>
+              <dt class="label">Project type</dt>
+              <dd>Marketplace · E-commerce</dd>
+            </div>
+            <div>
+              <dt class="label">Timeline</dt>
+              <dd>[ADD PROJECT TIMELINE]</dd>
+            </div>
+            <div>
+              <dt class="label">Team</dt>
+              <dd>[ADD TEAM]</dd>
+            </div>
+            <div>
+              <dt class="label">Responsibilities</dt>
+              <dd>
+                <ul>
+                  <li>UX Research</li>
+                  <li>Information Architecture</li>
+                  <li>User Flows</li>
+                  <li>Wireframing</li>
+                  <li>UI Design</li>
+                  <li>Responsive Design</li>
+                </ul>
+              </dd>
+            </div>
+            <div>
+              <dt class="label">Tools</dt>
+              <dd>
+                <ul>
+                  <li>Figma</li>
+                  <li>FigJam</li>
+                </ul>
+              </dd>
+            </div>
+          </dl>
+        </section>
+
+        <!-- 02 Context -->
+        <section id="context" class="case-block">
+          <header class="case-block-header">
+            <span class="label">02</span>
+            <h2>Context</h2>
+          </header>
+          <div class="context-grid">
+            <div class="context-card">
+              <h3 class="label">Business context</h3>
+              <p>Resale depends on inventory turnover: every item is a single unit.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">User context</h3>
+              <p>Parents buying and selling outgrown clothing, usually on mobile, usually in a hurry.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">Design context</h3>
+              <p>Browsing must feel effortless while the catalogue changes constantly.</p>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03 Problem -->
+        <section id="problem" class="case-block">
+          <header class="case-block-header">
+            <span class="label">03</span>
+            <h2>Problem</h2>
+          </header>
+          <ul class="chain-list">
+            <li class="chain-row">
+              <div><p class="label">Observation</p><p class="chain-value">Single-unit stock breaks standard e-commerce patterns.</p></div>
+              <div><p class="label">Evidence</p><p class="chain-value">[ADD EVIDENCE]</p></div>
+              <div><p class="label">Impact</p><p class="chain-value">Users find items that are already gone.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Observation</p><p class="chain-value">Size and age are two different mental models.</p></div>
+              <div><p class="label">Evidence</p><p class="chain-value">[ADD EVIDENCE]</p></div>
+              <div><p class="label">Impact</p><p class="chain-value">Filtering feels unreliable.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Observation</p><p class="chain-value">Condition information is inconsistent between listings.</p></div>
+              <div><p class="label">Evidence</p><p class="chain-value">[ADD EVIDENCE]</p></div>
+              <div><p class="label">Impact</p><p class="chain-value">Trust drops before checkout.</p></div>
+            </li>
+          </ul>
+          <blockquote class="statement-quote">
+            <p class="label">Problem statement</p>
+            <p>Buying second-hand requires trust the interface has to build, item by item, in very little time.</p>
+          </blockquote>
+          <p class="hmw-line"><span class="label">How might we</span>How might we make a constantly changing catalogue feel dependable?</p>
+        </section>
+
+        <!-- 04 Research -->
+        <section id="research" class="case-block">
+          <header class="case-block-header">
+            <span class="label">04</span>
+            <h2>Research</h2>
+          </header>
+          <div class="research-grid">
+            <div>
+              <p class="label mb-4">Interviews</p>
+              <p class="text-sm muted">[ADD NUMBER OF INTERVIEWS]</p>
+              <p class="text-sm muted">[ADD PARTICIPANT PROFILES]</p>
+              <ul class="mt-4 text-sm">
+                <li>— Trust in condition</li>
+                <li>— Size confusion</li>
+                <li>— Speed of browsing</li>
+                <li>— Price fairness</li>
+              </ul>
+              <p class="research-quote">[ADD INTERVIEW QUOTE]</p>
+            </div>
+            <div>
+              <p class="label mb-4">Competitive analysis</p>
+              <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>[ADD COMPETITOR 1]</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>[ADD COMPETITOR 2]</span></li>
+            </ul>
+              <ul class="dash-list mt-4">
+              <li><span class="dash" aria-hidden="true">—</span><span>Feed-first browsing</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Seller-centric listings</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Heavy filter panels</span></li>
+            </ul>
+              <ul class="dash-list mt-4">
+              <li><span class="dash" aria-hidden="true">—</span><span>Standardise condition language</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Combine size and age in one control</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Show availability honestly</span></li>
+            </ul>
+            </div>
+            <div>
+              <p class="label mb-4">User flows</p>
+              <ul class="flow-list">
+                <li>Current: home → filters → results → item → cart</li>
+                <li>Improved: home → curated feed → item → cart</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-4">Pain points</p>
+              <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Filters take too long on mobile</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Unclear item condition</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>No sense of what is new</span></li>
+            </ul>
+            </div>
+          </div>
+          <div class="mt-12">
+            <p class="label mb-5">Findings</p>
+            <ol class="findings-grid">
+              <li>
+                <span class="label">01</span>
+                <p>Users browse more than they search.</p>
+              </li>
+              <li>
+                <span class="label">02</span>
+                <p>Condition is the main trust signal.</p>
+              </li>
+              <li>
+                <span class="label">03</span>
+                <p>Sessions are short and mobile-first.</p>
+              </li>
+              <li>
+                <span class="label">04</span>
+                <p>[ADD RESEARCH FINDING]</p>
+              </li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- 05 Insights -->
+        <section id="insights" class="case-block">
+          <header class="case-block-header">
+            <span class="label">05</span>
+            <h2>Insights</h2>
+          </header>
+          <ul class="chain-list">
+            <li class="chain-row">
+              <div><p class="label">Finding</p><p class="chain-value">Users browse more than they search.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">Discovery matters more than filtering.</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value chain-value--accent">Lead with a curated feed; keep filters one tap away.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Finding</p><p class="chain-value">Condition wording varies per seller.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">Trust needs a shared vocabulary.</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value chain-value--accent">Define a fixed condition scale reused across the product.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Finding</p><p class="chain-value">Sizes are described by age and by number.</p></div>
+              <div><p class="label">Insight</p><p class="chain-value">One control should accept both.</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value chain-value--accent">Build a combined size/age selector.</p></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 06 Solution -->
+        <section id="solution" class="case-block">
+          <header class="case-block-header">
+            <span class="label">06</span>
+            <h2>Solution</h2>
+          </header>
+          <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Feed · Categories · Item · Seller · Cart · Account</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Filters as an overlay, not a sidebar</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Condition scale as a shared component</span></li>
+            </ul>
+          <ul class="chain-list mt-10">
+            <li class="chain-row">
+              <div><p class="label">Before</p><p class="chain-value">Filter-first results page.</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value">Move discovery to the front.</p></div>
+              <div><p class="label">After</p><p class="chain-value chain-value--accent">Curated feed with contextual filtering.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Before</p><p class="chain-value">Free-text condition notes.</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value">Standardise into a fixed scale.</p></div>
+              <div><p class="label">After</p><p class="chain-value chain-value--accent">Comparable listings across sellers.</p></div>
+            </li>
+            <li class="chain-row">
+              <div><p class="label">Before</p><p class="chain-value">[ADD BEFORE]</p></div>
+              <div><p class="label">Design decision</p><p class="chain-value">[ADD DECISION]</p></div>
+              <div><p class="label">After</p><p class="chain-value chain-value--accent">[ADD AFTER]</p></div>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 07 UI -->
+        <section id="ui" class="case-block">
+          <header class="case-block-header">
+            <span class="label">07</span>
+            <h2>UI</h2>
+          </header>
+          <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Mobile first</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Photography leads</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Quiet interface</span></li>
+            </ul>
+          <div class="ui-grid">
+            <div>
+              <p class="label mb-4">Tokens</p>
+              <dl class="tokens-list">
+                <div class="tokens-row">
+                  <dt>Colour</dt>
+                  <dd>Neutral base, one accent for actions</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Typography</dt>
+                  <dd>Two sizes for browsing, one for detail</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Spacing</dt>
+                  <dd>4pt base scale</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Radius</dt>
+                  <dd>4 / 8</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Elevation</dt>
+                  <dd>Flat, borders instead of shadows</dd>
+                </div>
+                <div class="tokens-row">
+                  <dt>Motion</dt>
+                  <dd>Short transitions, no bounce</dd>
+                </div>
+              </dl>
+            </div>
+            <div>
+              <p class="label mb-4">Components</p>
+              <ul class="tag-list">
+                <li class="tag-outline">Item card</li>
+                <li class="tag-outline">Condition badge</li>
+                <li class="tag-outline">Size selector</li>
+                <li class="tag-outline">Filter overlay</li>
+                <li class="tag-outline">Cart</li>
+                <li class="tag-outline">Navigation</li>
+              </ul>
+              <p class="label mt-8 mb-4">States</p>
+              <ul class="tag-list">
+                <li class="tag-solid">Default</li>
+                <li class="tag-solid">Hover</li>
+                <li class="tag-solid">Active</li>
+                <li class="tag-solid">Focus</li>
+                <li class="tag-solid">Disabled</li>
+                <li class="tag-solid">Sold out</li>
+                <li class="tag-solid">Error</li>
+              </ul>
+            </div>
+            <div>
+              <p class="label mb-3">Typography</p>
+              <p class="muted">Compact hierarchy so photos stay dominant in the feed.</p>
+            </div>
+            <div>
+              <p class="label mb-3">Colour</p>
+              <p class="muted">Neutral surfaces so garment colours are read correctly.</p>
+            </div>
+          </div>
+          <div class="mt-10">
+            <p class="label mb-3">Responsive</p>
+            <ul class="dash-list">
+              <li><span class="dash" aria-hidden="true">—</span><span>Mobile 375–430 (primary)</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Tablet 768–1024</span></li>
+              <li><span class="dash" aria-hidden="true">—</span><span>Desktop 1440</span></li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- 08 Prototype -->
+        <section id="prototype" class="case-block">
+          <header class="case-block-header">
+            <span class="label">08</span>
+            <h2>Prototype</h2>
+          </header>
+          <ul class="prototype-grid">
+            <li class="prototype-card">
+              <div class="prototype-placeholder">
+                <span class="label">[ADD PROTOTYPE EMBED]</span>
+              </div>
+              <p>Browse and buy flow</p>
+            </li>
+            <li class="prototype-card">
+              <div class="prototype-placeholder">
+                <span class="label">[ADD PROTOTYPE EMBED]</span>
+              </div>
+              <p>List an item flow</p>
+            </li>
+          </ul>
+        </section>
+
+        <!-- 09 Results -->
+        <section id="results" class="case-block">
+          <header class="case-block-header">
+            <span class="label">09</span>
+            <h2>Results</h2>
+          </header>
+          <p class="max-w-xl muted">Qualitative outcomes only — no quantitative metrics available.</p>
+          <div class="results-stack">
+            <div class="result-placeholder">
+              <span class="label">[ADD FINAL SCREENSHOT]</span>
+            </div>
+            <div class="result-placeholder">
+              <span class="label">[ADD RESULT]</span>
+            </div>
+            <div class="result-placeholder">
+              <span class="label">[ADD RESPONSIVE COMPOSITION]</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 10 Learnings -->
+        <section id="learnings" class="case-block">
+          <header class="case-block-header">
+            <span class="label">10</span>
+            <h2>Learnings</h2>
+          </header>
+          <div class="learnings-grid">
+            <div class="context-card">
+              <h3 class="label">What worked</h3>
+              <p>Designing for one-of-a-kind inventory forced clearer availability rules.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">What I learned</h3>
+              <p>Trust is an interface problem as much as a content problem.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">What I would do differently</h3>
+              <p>I would test the condition scale with real sellers earlier.</p>
+            </div>
+            <div class="context-card">
+              <h3 class="label">What I would explore next</h3>
+              <p>Personalised feeds based on size and season.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Next project -->
+    <div class="container next-project-band">
+      <a href="golden-cookies.html" class="next-project-link">
+        <p class="label">Next project</p>
+        <p class="next-project-title">Golden Cookies →</p>
+      </a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">Romi<span class="accent-dot">.</span></p>
+          <p class="label mt-3">UX/UI Designer</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <p class="label">Navigation</p>
+          <a href="../index.html" class="link-underline">Home</a>
+          <a href="work.html" class="link-underline">Work</a>
+          <a href="about.html" class="link-underline">About</a>
+          <a href="contact.html" class="link-underline">Contact</a>
+        </nav>
+
+        <div class="footer-social">
+          <p class="label">Social</p>
+          <ul>
+            <li><a href="[ADD LINKEDIN URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a></li>
+            <li><a href="[ADD BEHANCE URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="Behance (opens in a new tab)">Behance</a></li>
+            <li><a href="[ADD GITHUB URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="GitHub (opens in a new tab)">GitHub</a></li>
+            <li><a href="mailto:[ADD EMAIL ADDRESS]" class="link-underline" aria-label="Email — Gmail">Gmail</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-controls">
+          <div>
+            <p class="label">Language</p>
+            <div class="lang-switch" role="group" aria-label="Switch language">
+          <a href="rainbow.html" hreflang="en" aria-current="true">EN</a>
+          <span class="lang-sep" aria-hidden="true">/</span>
+          <a href="../es/pages/rainbow.html" hreflang="es">ES</a>
+        </div>
+          </div>
+          <div>
+            <p class="label">Theme</p>
+            <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
+          <span class="theme-switch-knob" aria-hidden="true"></span>
+          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+        </label>
+          </div>
+        </div>
+      </div>
+
+      <p class="label footer-copy">© 2026 Romi — All rights reserved.</p>
+    </div>
+  </footer>
+
+  <a href="#top" class="scroll-top" aria-label="Back to top">↑</a>
+</body>
+</html>
