@@ -1,29 +1,32 @@
-# Romi — Portfolio (Pure HTML5 & CSS3)
+# Romi — Portfolio
 
-Standalone static version of the portfolio, migrated from React / Vite / TanStack / Tailwind CSS into pure **HTML5**, **CSS3**, and local assets.
-
-No JavaScript, Node.js, build tools, or local server are required.
+El proyecto utiliza archivos HTML independientes, hojas de estilo CSS y recursos locales. No requiere JavaScript, Node.js, herramientas de compilación ni servidor local para visualizarse.
 
 ---
 
-## How to Open
+## Cómo visualizar el proyecto
 
-Double-click `index.html` to open it directly in any modern browser (`file://`), or open the folder in Visual Studio Code and open `index.html` / `es/index.html`.
+1. Descargá o cloná el repositorio.
+2. Abrí la carpeta del proyecto.
+3. Hacé doble clic en index.html para visualizar la versión en inglés.
+4. Para visualizar la versión en español, abrí es/index.html.
+
+También podés abrir la carpeta en Visual Studio Code y trabajar directamente sobre los archivos HTML y CSS.
 
 ---
 
-## Folder Structure
+## Estructura de carpetas
 
 ```text
 portfolio-html-css/
-├── index.html                  # Home (English)
+├── index.html                  # Inicio (Inglés)
 ├── pages/
-│   ├── work.html               # Selected work (English)
-│   ├── about.html              # About (English)
-│   ├── contact.html            # Contact (English)
-│   ├── ecolors.html            # eColors case study (English)
-│   ├── rainbow.html            # Rainbow case study (English)
-│   └── golden-cookies.html     # Golden Cookies case study (English)
+│   ├── work.html               # Proyectos (Inglés)
+│   ├── about.html              # Sobre mí (Inglés)
+│   ├── contact.html            # Contacto (Inglés)
+│   ├── ecolors.html            # Caso de estudio eColors (Inglés)
+│   ├── add-on.html             # Caso de estudio Add-On (Inglés)
+│   └── ebrou.html              # Caso de estudio eBROU (Inglés)
 ├── es/
 │   ├── index.html              # Inicio (Español)
 │   └── pages/
@@ -31,47 +34,37 @@ portfolio-html-css/
 │       ├── about.html          # Sobre mí (Español)
 │       ├── contact.html        # Contacto (Español)
 │       ├── ecolors.html        # Caso de estudio eColors (Español)
-│       ├── rainbow.html        # Caso de estudio Rainbow (Español)
-│       └── golden-cookies.html # Caso de estudio Golden Cookies (Español)
+│       ├── add-on.html         # Caso de estudio Add-On (Español)
+│       └── ebrou.html          # Caso de estudio eBROU (Español)
 ├── css/
-│   └── styles.css              # Complete design system & responsive styles
+│   └── styles.css              # Sistema de diseño y estilos responsive
 ├── assets/
-│   ├── images/                 # Project cover images (.jpg)
-│   ├── icons/                  # favicon.ico
-│   └── fonts/                  # Local .woff2 fonts + fonts.css
+│   ├── images/                 # Imágenes de los proyectos (.jpg)
+│   ├── icons/                  # Iconos y favicon.ico
+│   └── fonts/                  # Fuentes locales y configuración tipográfica
 └── README.md
 ```
 
 ---
 
-## Where to Edit
+## Tipografías y recursos locales
 
-- **Text & content (English):** Edit `index.html` and the files inside `pages/`.
-- **Text & content (Spanish):** Edit `es/index.html` and the files inside `es/pages/`.
-- **Profile placeholders:** Replace `[ADD EMAIL ADDRESS]`, `[ADD LINKEDIN URL]`, `[ADD GITHUB URL]`, `[ADD BEHANCE URL]`, and `[ADD YEAR]` / case-study placeholders in the HTML files.
-- **Colors, typography, spacing, layout & animations:** Edit `css/styles.css`. All design tokens are defined at the top inside `:root`.
-- **Images:** Replace or add images inside `assets/images/` and update the `src` attributes in the HTML files (for example, to replace the Hero or About portrait placeholder, replace `<div class="image-placeholder">...</div>` with `<img src="assets/images/your-photo.jpg" alt="...">`).
+El proyecto usa las siguientes tipografías: **Instrument Serif**, **DM Sans**, and **JetBrains Mono**. Las fuentes están almacenadas en `assets/fonts/` y se cargan mediante `assets/fonts/fonts.css` (importado desde `css/styles.css`). No se usan servicios externos ni CDN para cargar las tipografías.
 
 ---
 
-## Fonts & Offline Use
+## Funcionalidades y consideraciones técnicas
 
-The original fonts (**Instrument Serif**, **DM Sans**, and **JetBrains Mono**) are downloaded locally inside `assets/fonts/` and loaded through `assets/fonts/fonts.css` (imported by `css/styles.css`). No external CDN is required.
+Esta versión utiliza exclusivamente HTML y CSS. Algunas funcionalidades de la versión original fueron adaptadas o simplificadas:
 
----
-
-## Pure HTML/CSS Alternatives & Limitations
-
-Because this version contains **zero JavaScript**:
-
-1. **Theme toggle (Light / Dark):** Works using a pure CSS checkbox (`#theme-toggle`) and `:has()`. Modern browsers support it immediately, but the selected theme resets to Light when navigating to another HTML page because there is no `localStorage`.
-2. **Mobile navigation menu:** Works using a pure CSS checkbox (`#menu-toggle`). No JavaScript required.
-3. **Language switcher (EN / ES):** Implemented as standard HTML links between English pages (`index.html`, `pages/*.html`) and Spanish pages (`es/index.html`, `es/pages/*.html`).
-4. **Custom cursor:** Omitted (tracking mouse coordinates requires JavaScript). The native cursor is used everywhere; project card hover circles (`VIEW PROJECT` / `VER PROYECTO`) still animate cleanly with pure CSS.
-5. **Scroll-hide navbar:** The header remains cleanly fixed at the top with a subtle backdrop blur instead of hiding on scroll-down / showing on scroll-up.
-6. **Scroll-reveal animations:** Content is always visible immediately (no hidden elements waiting for `IntersectionObserver`). The page-entrance animation and all hover/focus transitions remain active.
-7. **Reading progress bar (Case Studies):** Uses pure CSS scroll-driven animation (`animation-timeline: scroll()`). Browsers that support it show a live progress bar below the header; older browsers omit it gracefully.
-8. **Active section highlight in Case Studies:** All sticky section anchor links work smoothly with `#id` scrolling, but automatic scroll-spy highlighting requires JavaScript and is omitted.
-9. **Scroll-to-top button:** Always visible as a standard smooth-scrolling `<a href="#top">` button in the bottom-right corner.
-10. **Contact form:** Uses native HTML `action="mailto:..."` submission instead of a JS handler and status message. Replace `[ADD EMAIL ADDRESS]` with your real email address before publishing.
-11. **Copyright year:** Hardcoded as `2026` in the footer HTML (update manually if needed).
+1. **Modo claro y oscuro**: implementado mediante un checkbox y CSS, utilizando :has(). La selección del tema se restablece al navegar entre páginas.
+2. **Menú de navegación móvil**: implementado mediante un checkbox y CSS, sin necesidad de JavaScript.
+3. **Selector de idioma**: permite navegar entre las versiones en inglés y español mediante enlaces HTML independientes.
+4. **Cursor personalizado**: omitido. Se utiliza el cursor nativo del navegador. Se conservan las animaciones de las tarjetas de proyectos.
+5. **Navegación al desplazarse**: el encabezado permanece fijo en la parte superior, con un efecto sutil de transparencia y desenfoque.
+6. **Animaciones de entrada**: el contenido permanece visible desde la carga inicial. Se conservan las animaciones de entrada de página y las transiciones CSS.
+7. **Barra de progreso de lectura**: implementada mediante CSS y animation-timeline: scroll(). Su funcionamiento depende de la compatibilidad del navegador.
+8. **Navegación entre secciones**: los enlaces internos funcionan mediante anclas HTML, pero el resaltado automático de la sección activa fue omitido.
+9. **Botón para volver al inicio**: implementado mediante un enlace HTML con desplazamiento suave.
+10. **Formulario de contacto**: utiliza el protocolo mailto: para abrir el cliente de correo del usuario.
+11. **Año de copyright**: establecido manualmente en el HTML y actualizable cuando corresponda.
