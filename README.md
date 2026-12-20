@@ -8,8 +8,7 @@ El proyecto utiliza archivos HTML independientes, hojas de estilo CSS y recursos
 
 1. Descargá o cloná el repositorio.
 2. Abrí la carpeta del proyecto.
-3. Hacé doble clic en index.html para visualizar la versión en inglés.
-4. Para visualizar la versión en español, abrí es/index.html.
+3. Hacé doble clic en index.html para visualizar la versión principal en español.
 
 También podés abrir la carpeta en Visual Studio Code y trabajar directamente sobre los archivos HTML y CSS.
 
@@ -19,23 +18,14 @@ También podés abrir la carpeta en Visual Studio Code y trabajar directamente s
 
 ```text
 portfolio-html-css/
-├── index.html                  # Inicio (Inglés)
+├── index.html                  # Inicio (Español)
 ├── pages/
-│   ├── work.html               # Proyectos (Inglés)
-│   ├── about.html              # Sobre mí (Inglés)
-│   ├── contact.html            # Contacto (Inglés)
-│   ├── ecolors.html            # Caso de estudio eColors (Inglés)
-│   ├── add-on.html             # Caso de estudio Add-On (Inglés)
-│   └── ebrou.html              # Caso de estudio eBROU (Inglés)
-├── es/
-│   ├── index.html              # Inicio (Español)
-│   └── pages/
-│       ├── work.html           # Proyectos (Español)
-│       ├── about.html          # Sobre mí (Español)
-│       ├── contact.html        # Contacto (Español)
-│       ├── ecolors.html        # Caso de estudio eColors (Español)
-│       ├── add-on.html         # Caso de estudio Add-On (Español)
-│       └── ebrou.html          # Caso de estudio eBROU (Español)
+│   ├── work.html               # Proyectos (Español)
+│   ├── about.html              # Sobre mí (Español)
+│   ├── contact.html            # Contacto (Español)
+│   ├── ecolors.html            # Caso de estudio eColors (Español)
+│   ├── add-on.html             # Caso de estudio Add-On (Español)
+│   └── ebrou.html              # Caso de estudio eBROU (Español)
 ├── css/
 │   └── styles.css              # Sistema de diseño y estilos responsive
 ├── assets/
