@@ -1,41 +1,40 @@
 /* ==========================================================================
-   DESIGN SYSTEM — Romi / UX-UI Portfolio (Pure CSS3)
-   --------------------------------------------------------------------------
-   Migrated faithfully from the original Tailwind v4 + React portfolio.
-   Every colour, font, radius and motion value lives as a CSS variable below.
-
-   Brand:  primary #522E38 (deep plum)  ·  accent #FFC2D4 (soft pink)
+   Sistema de diseño — Romi / Portfolio UX-UI
+   Marca:  primario #522E38 (ciruela intenso)  ·  acento #FFC2D4 (rosado suave)
    ========================================================================== */
 
 @import url("../assets/fonts/fonts.css");
 
 /* --------------------------------------------------------------------------
-   1. DESIGN TOKENS
+   1. TOKENS DE DISEÑO
    -------------------------------------------------------------------------- */
 :root {
-  /* Light theme */
+  color-scheme: light;
+
+  /* Tema claro */
   --background: oklch(0.977 0.008 80);
   --surface: oklch(0.995 0.004 80);
   --surface-alt: oklch(0.945 0.014 40);
   --text: oklch(0.31 0.048 8);
-  --muted: oklch(0.53 0.028 12);
+  --muted: oklch(0.5 0.028 12);
   --primary: oklch(0.34 0.056 8);
   --primary-foreground: oklch(0.985 0.006 80);
   --accent: oklch(0.87 0.075 357);
   --accent-foreground: oklch(0.31 0.048 8);
   --border: oklch(0.88 0.014 40);
 
-  /* Typography */
+  /* Tipografía */
   --font-display: "Instrument Serif", Georgia, serif;
   --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
   --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --tracking-tight: -0.025em;
 
-  /* Radii */
+  /* Radios */
   --radius-sm: 2px;
   --radius-md: 4px;
   --radius-lg: 8px;
 
-  /* Motion */
+  /* Movimiento */
   --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
 
   /* Layout */
@@ -43,14 +42,15 @@
   --header-height: 4rem;
 }
 
-/* Deliberate dark palette — toggled with pure CSS via #theme-toggle checkbox */
-:root:has(#theme-toggle:checked),
-body:has(#theme-toggle:checked) {
+/* Paleta oscura deliberada — se activa solo con CSS mediante el checkbox #theme-toggle */
+:root:has(#theme-toggle:checked) {
+  color-scheme: dark;
+
   --background: oklch(0.19 0.024 12);
   --surface: oklch(0.235 0.03 10);
   --surface-alt: oklch(0.28 0.034 9);
   --text: oklch(0.94 0.012 60);
-  --muted: oklch(0.72 0.024 20);
+  --muted: oklch(0.74 0.024 20);
   --primary: oklch(0.87 0.075 357);
   --primary-foreground: oklch(0.22 0.036 10);
   --accent: oklch(0.82 0.09 355);
@@ -59,21 +59,22 @@ body:has(#theme-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   2. RESET & BASE
+   2. RESET Y BASE
    -------------------------------------------------------------------------- */
 *,
 *::before,
 *::after {
   box-sizing: border-box;
-  border-color: var(--border);
-  border-width: 0;
-  border-style: solid;
+  border: 0 solid var(--border);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-height) + 1.5rem);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   font-size: 16px;
 }
 
@@ -105,6 +106,11 @@ h2,
 h3,
 h4 {
   font-weight: 400;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
 }
 
 ul,
@@ -142,7 +148,15 @@ textarea {
   outline-offset: 3px;
 }
 
-/* Visually hidden helper for accessible checkboxes */
+/* El checkbox oculto debe mostrar foco en su etiqueta asociada */
+#theme-toggle:focus-visible ~ .site-header label[for="theme-toggle"],
+#theme-toggle:focus-visible ~ .site-footer label[for="theme-toggle"],
+#menu-toggle:focus-visible ~ .site-header label[for="menu-toggle"] {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+/* Ayuda para ocultar visualmente los checkboxes accesibles */
 .sr-only {
   position: absolute;
   width: 1px;
@@ -155,8 +169,26 @@ textarea {
   border: 0;
 }
 
+/* Enlace "Saltar al contenido" */
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 0.75rem;
+  z-index: 100;
+  padding: 0.625rem 1rem;
+  background-color: var(--primary);
+  color: var(--primary-foreground);
+  font-size: 0.875rem;
+  transform: translateY(-200%);
+  transition: transform 300ms var(--ease-editorial);
+}
+
+.skip-link:focus-visible {
+  transform: none;
+}
+
 /* --------------------------------------------------------------------------
-   3. LAYOUT & TYPOGRAPHY UTILITIES
+   3. UTILIDADES DE LAYOUT Y TIPOGRAFÍA
    -------------------------------------------------------------------------- */
 .container {
   width: 100%;
@@ -200,7 +232,7 @@ textarea {
   color: var(--muted);
 }
 
-/* Editorial eyebrow label */
+/* Etiqueta editorial */
 .label {
   font-family: var(--font-mono);
   font-size: 0.6875rem;
@@ -209,7 +241,7 @@ textarea {
   color: var(--muted);
 }
 
-/* Animated underline for text links */
+/* Subrayado animado para enlaces de texto */
 .link-underline {
   position: relative;
   display: inline-block;
@@ -228,15 +260,21 @@ textarea {
   transition: transform 400ms var(--ease-editorial);
 }
 
-.link-underline:hover::after,
 .link-underline:focus-visible::after,
 .link-underline[aria-current="page"]::after {
   transform: scaleX(1);
   transform-origin: left;
 }
 
+@media (hover: hover) {
+  .link-underline:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+  }
+}
+
 /* --------------------------------------------------------------------------
-   4. HEADER, NAVIGATION & PURE-CSS MOBILE MENU
+   4. ENCABEZADO, NAVEGACIÓN Y MENÚ MÓVIL (SOLO CSS)
    -------------------------------------------------------------------------- */
 .site-header {
   position: fixed;
@@ -265,7 +303,7 @@ textarea {
   font-family: var(--font-display);
   font-size: 1.25rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .nav-primary {
@@ -280,9 +318,15 @@ textarea {
   transition: color 300ms ease;
 }
 
-.nav-primary a:hover,
+.nav-primary a:focus-visible,
 .nav-primary a[aria-current="page"] {
   color: var(--text);
+}
+
+@media (hover: hover) {
+  .nav-primary a:hover {
+    color: var(--text);
+  }
 }
 
 .header-controls {
@@ -298,7 +342,7 @@ textarea {
   background-color: var(--border);
 }
 
-/* Mobile menu toggle label */
+/* Botón del menú móvil */
 .menu-toggle-btn {
   display: inline-flex;
   align-items: center;
@@ -312,11 +356,12 @@ textarea {
   display: none;
 }
 
-/* Mobile overlay drawer */
+/* Panel de navegación móvil */
 .mobile-nav {
   display: none;
   height: calc(100dvh - var(--header-height));
   overflow-y: auto;
+  overscroll-behavior: contain;
   background-color: var(--background);
   border-top: 1px solid var(--border);
   animation: page-in 420ms var(--ease-editorial) both;
@@ -340,7 +385,7 @@ textarea {
   font-family: var(--font-display);
   font-size: 3rem;
   line-height: 1.15;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .mobile-nav-links a[aria-current="page"] {
@@ -356,7 +401,7 @@ textarea {
   justify-content: space-between;
 }
 
-/* Open state via hidden checkbox */
+/* Estado abierto mediante el checkbox oculto */
 #menu-toggle:checked ~ .site-header .mobile-nav {
   display: block;
 }
@@ -391,7 +436,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   5. LANGUAGE SWITCH & THEME TOGGLE (PURE CSS)
+   5. SELECTOR DE IDIOMA Y TEMA (SOLO CSS)
    -------------------------------------------------------------------------- */
 .lang-switch {
   display: flex;
@@ -404,13 +449,19 @@ body:has(#menu-toggle:checked) {
 }
 
 .lang-switch a {
-  padding-inline: 0.125rem;
+  padding: 0.5rem 0.25rem;
   color: var(--muted);
   transition: color 300ms ease;
 }
 
-.lang-switch a:hover {
+.lang-switch a:focus-visible {
   color: var(--text);
+}
+
+@media (hover: hover) {
+  .lang-switch a:hover {
+    color: var(--text);
+  }
 }
 
 .lang-switch a[aria-current="true"] {
@@ -468,7 +519,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   6. BREADCRUMBS
+   6. MIGAS DE PAN
    -------------------------------------------------------------------------- */
 .breadcrumbs {
   margin-bottom: 2rem;
@@ -489,24 +540,31 @@ body:has(#menu-toggle:checked) {
   min-width: 0;
 }
 
-.breadcrumbs a {
-  max-width: 9rem;
+.breadcrumbs a,
+.breadcrumbs [aria-current="page"] {
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+.breadcrumbs a {
+  max-width: 9rem;
   color: var(--muted);
   transition: color 300ms ease;
 }
 
-.breadcrumbs a:hover {
+.breadcrumbs a:focus-visible {
   color: var(--text);
+}
+
+@media (hover: hover) {
+  .breadcrumbs a:hover {
+    color: var(--text);
+  }
 }
 
 .breadcrumbs [aria-current="page"] {
   max-width: 12rem;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
   color: var(--text);
 }
 
@@ -522,7 +580,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   7. IMAGE PLACEHOLDER
+   7. MARCADOR DE IMAGEN
    -------------------------------------------------------------------------- */
 .image-frame {
   position: relative;
@@ -574,12 +632,13 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   8. HOME PAGE
+   8. PÁGINA DE INICIO
    -------------------------------------------------------------------------- */
 .hero {
   display: flex;
   align-items: center;
   min-height: 86vh;
+  min-height: 86svh;
   padding-block: 5rem;
 }
 
@@ -593,7 +652,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 16vw;
   line-height: 0.82;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .hero-headline {
@@ -626,7 +685,7 @@ body:has(#menu-toggle:checked) {
   align-items: center;
   gap: 0.75rem;
   border-bottom: 1px solid var(--text);
-  padding-bottom: 0.5rem;
+  padding-block: 0.75rem 0.5rem;
   font-size: 0.875rem;
 }
 
@@ -635,7 +694,8 @@ body:has(#menu-toggle:checked) {
   transition: transform 500ms var(--ease-editorial);
 }
 
-.hero-cta:hover .arrow {
+.hero-cta:hover .arrow,
+.hero-cta:focus-visible .arrow {
   transform: translateX(4px);
 }
 
@@ -661,7 +721,7 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* Home sections */
+/* Secciones de inicio */
 .section-band {
   border-top: 1px solid var(--border);
   padding-block: 4rem;
@@ -687,13 +747,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 2.25rem;
   line-height: 1;
-  letter-spacing: -0.025em;
-}
-
-@media (min-width: 768px) {
-  .section-title-lg {
-    font-size: 3.75rem;
-  }
+  letter-spacing: var(--tracking-tight);
 }
 
 .section-lead-display {
@@ -705,31 +759,35 @@ body:has(#menu-toggle:checked) {
 }
 
 @media (min-width: 768px) {
+  .section-title-lg {
+    font-size: 3.75rem;
+  }
+
   .section-lead-display {
     font-size: 3rem;
   }
 }
 
-.projects-stack {
+.projects-stack,
+.projects-stack-work {
   display: flex;
   flex-direction: column;
+}
+
+.projects-stack {
   gap: 6rem;
+}
+
+.projects-stack-work {
+  gap: 7rem;
+  padding-bottom: 6rem;
 }
 
 @media (min-width: 768px) {
   .projects-stack {
     gap: 9rem;
   }
-}
 
-.projects-stack-work {
-  display: flex;
-  flex-direction: column;
-  gap: 7rem;
-  padding-bottom: 6rem;
-}
-
-@media (min-width: 768px) {
   .projects-stack-work {
     gap: 11rem;
     padding-bottom: 9rem;
@@ -741,7 +799,7 @@ body:has(#menu-toggle:checked) {
   font-size: 0.875rem;
 }
 
-/* Approach grid */
+/* Cuadrícula de enfoque */
 .approach-grid {
   margin-top: 4rem;
   display: grid;
@@ -779,7 +837,7 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* About teaser */
+/* Adelanto de "Sobre mí" */
 .about-teaser {
   display: flex;
   flex-wrap: wrap;
@@ -803,7 +861,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   9. PROJECT CARD
+   9. TARJETA DE PROYECTO
    -------------------------------------------------------------------------- */
 .project-card {
   width: 100%;
@@ -837,6 +895,7 @@ body:has(#menu-toggle:checked) {
 .project-card-media {
   position: relative;
   overflow: hidden;
+  aspect-ratio: 1600 / 1104;
   background-color: var(--surface-alt);
 }
 
@@ -904,7 +963,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 2.25rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
   transition: transform 500ms var(--ease-editorial);
 }
 
@@ -937,7 +996,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   10. SUBPAGE HEADERS (WORK, ABOUT, CONTACT)
+   10. ENCABEZADOS DE SUBPÁGINAS (PROYECTOS, SOBRE MÍ, CONTACTO)
    -------------------------------------------------------------------------- */
 .page-header {
   padding-block: 3.5rem;
@@ -953,7 +1012,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 4.5rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .page-lead-work {
@@ -969,7 +1028,7 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* About page */
+/* Página "Sobre mí" */
 .about-hero-grid {
   display: grid;
   gap: 3rem;
@@ -979,7 +1038,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 4.5rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .about-lead {
@@ -1079,7 +1138,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 2.25rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .about-cta-link .arrow {
@@ -1088,7 +1147,8 @@ body:has(#menu-toggle:checked) {
   transition: transform 500ms var(--ease-editorial);
 }
 
-.about-cta-link:hover .arrow {
+.about-cta-link:hover .arrow,
+.about-cta-link:focus-visible .arrow {
   transform: translateX(8px);
 }
 
@@ -1102,13 +1162,13 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* Contact page */
+/* Página de contacto */
 .contact-title {
   max-width: 56rem;
   font-family: var(--font-display);
   font-size: 3.75rem;
   line-height: 0.95;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 @media (min-width: 768px) {
@@ -1176,6 +1236,12 @@ body:has(#menu-toggle:checked) {
   border-bottom-color: var(--primary);
 }
 
+.form-field input:focus-visible,
+.form-field textarea:focus-visible {
+  outline: none;
+  border-bottom-width: 2px;
+}
+
 .btn-primary {
   display: inline-flex;
   align-items: center;
@@ -1201,9 +1267,9 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   11. CASE STUDY PAGE
+   11. PÁGINA DE CASO DE ESTUDIO
    -------------------------------------------------------------------------- */
-/* Pure CSS scroll-driven reading progress bar */
+/* Barra de progreso de lectura impulsada por scroll (solo CSS) */
 .reading-progress {
   position: fixed;
   left: 0;
@@ -1256,7 +1322,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 3.75rem;
   line-height: 0.95;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .case-meta-dl {
@@ -1321,7 +1387,7 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* Sticky case study index */
+/* Índice fijo del caso de estudio */
 .case-nav-details {
   display: block;
 }
@@ -1352,7 +1418,8 @@ body:has(#menu-toggle:checked) {
   transition: color 300ms ease;
 }
 
-.case-nav-list a:hover {
+.case-nav-list a:hover,
+.case-nav-list a:focus-visible {
   color: var(--text);
 }
 
@@ -1376,7 +1443,7 @@ body:has(#menu-toggle:checked) {
   }
 }
 
-/* Case study blocks */
+/* Bloques del caso de estudio */
 .case-block {
   border-top: 1px solid var(--border);
   padding-block: 3.5rem;
@@ -1405,7 +1472,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 1.875rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 @media (min-width: 768px) {
@@ -1721,11 +1788,12 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 3rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
   transition: transform 500ms var(--ease-editorial);
 }
 
-.next-project-link:hover .next-project-title {
+.next-project-link:hover .next-project-title,
+.next-project-link:focus-visible .next-project-title {
   transform: translateX(12px);
 }
 
@@ -1740,7 +1808,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   12. FOOTER & SCROLL TO TOP
+   12. PIE DE PÁGINA Y BOTÓN "VOLVER ARRIBA"
    -------------------------------------------------------------------------- */
 .site-footer {
   border-top: 1px solid var(--border);
@@ -1760,7 +1828,7 @@ body:has(#menu-toggle:checked) {
   font-family: var(--font-display);
   font-size: 2.25rem;
   line-height: 1;
-  letter-spacing: -0.025em;
+  letter-spacing: var(--tracking-tight);
 }
 
 .footer-nav,
@@ -1785,7 +1853,9 @@ body:has(#menu-toggle:checked) {
 }
 
 .footer-nav a:hover,
-.footer-social a:hover {
+.footer-nav a:focus-visible,
+.footer-social a:hover,
+.footer-social a:focus-visible {
   color: var(--text);
 }
 
@@ -1832,7 +1902,8 @@ body:has(#menu-toggle:checked) {
     transform 300ms var(--ease-editorial);
 }
 
-.scroll-top:hover {
+.scroll-top:hover,
+.scroll-top:focus-visible {
   border-color: var(--primary);
   background-color: var(--primary);
   color: var(--primary-foreground);
@@ -1840,7 +1911,7 @@ body:has(#menu-toggle:checked) {
 }
 
 /* --------------------------------------------------------------------------
-   13. ACCESSIBILITY — REDUCED MOTION
+   13. ACCESIBILIDAD — MOVIMIENTO REDUCIDO
    -------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -1851,11 +1922,32 @@ body:has(#menu-toggle:checked) {
   *::before,
   *::after {
     animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
     transition-duration: 0.001ms !important;
   }
 }
 
-/* Utility spacing helpers for readable markup */
+/* --------------------------------------------------------------------------
+   14. IMPRESIÓN
+   -------------------------------------------------------------------------- */
+@media print {
+  .site-header,
+  .scroll-top,
+  .skip-link,
+  .reading-progress,
+  .scroll-hint {
+    display: none !important;
+  }
+
+  .site-main {
+    padding-top: 0;
+    animation: none;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   15. UTILIDADES DE ESPACIADO
+   -------------------------------------------------------------------------- */
 .mt-3 { margin-top: 0.75rem; }
 .mt-4 { margin-top: 1rem; }
 .mt-6 { margin-top: 1.5rem; }

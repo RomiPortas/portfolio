@@ -3,17 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#522E38">
 
-  <title>Romi — UX/UI &amp; Product Designer</title>
-  
-  <meta name="description" content="Portfolio de Romi, Product Designer (UX/UI). Diseño experiencias digitales a través de investigación, estrategia, diseño de interfaces y sistemas de diseño.">
+  <title>Romi — Diseñadora UX/UI y de Producto</title>
+
+  <meta name="description" content="Portfolio de Romi, diseñadora de producto (UX/UI). Diseño experiencias digitales a través de investigación, estrategia, diseño de interfaces y sistemas de diseño.">
   <meta name="author" content="Romina Portas">
+
+  <link rel="canonical" href="https://romi.design/">
+  <link rel="alternate" hreflang="es" href="https://romi.design/">
+  <link rel="alternate" hreflang="en" href="https://romi.design/en/">
+  <link rel="alternate" hreflang="x-default" href="https://romi.design/">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Romi — Product Designer (UX/UI)">
+  <meta property="og:locale" content="es_UY">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:site_name" content="Romi">
+  <meta property="og:title" content="Romi — Diseñadora de Producto (UX/UI)">
   <meta property="og:description" content="Portfolio de Romi. Diseño experiencias digitales combinando investigación, estrategia, diseño visual y tecnología.">
-  <meta property="og:image" content="assets/images/og-image.jpg">
+  <meta property="og:image" content="https://romi.design/assets/images/og-image.jpg">
   <meta property="og:url" content="https://romi.design/">
 
   <link rel="icon" href="assets/icons/favicon.ico" type="image/x-icon">
@@ -21,87 +31,82 @@
 </head>
 
 <body id="top">
-  <!-- Pure CSS state toggles for theme (Light/Dark) and mobile navigation -->
-  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Toggle colour theme">
-  <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Open menu">
+  <a href="#contenido" class="skip-link">Saltar al contenido</a>
+
+  <!-- Interruptores solo con CSS para el tema (claro/oscuro) y el menú móvil -->
+  <input type="checkbox" id="theme-toggle" class="sr-only" aria-label="Cambiar tema de color">
+  <input type="checkbox" id="menu-toggle" class="sr-only" aria-label="Abrir menú">
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="index.html" class="brand">Romi<span class="accent-dot">.</span></a>
+      <a href="index.html" class="brand" aria-label="Romi — Inicio">Romi<span class="accent-dot">.</span></a>
 
-      <nav class="nav-primary" aria-label="Primary">
-        <a href="index.html" class="link-underline" aria-current="page">Home</a>
-        <a href="pages/work.html" class="link-underline">Work</a>
-        <a href="pages/about.html" class="link-underline">About</a>
-        <a href="pages/contact.html" class="link-underline">Contact</a>
+      <nav class="nav-primary" aria-label="Principal">
+        <a href="index.html" class="link-underline" aria-current="page">Inicio</a>
+        <a href="pages/work.html" class="link-underline">Proyectos</a>
+        <a href="pages/about.html" class="link-underline">Sobre mí</a>
+        <a href="pages/contact.html" class="link-underline">Contacto</a>
       </nav>
 
       <div class="header-controls">
-        <div class="lang-switch" role="group" aria-label="Switch language">
-          <a href="index.html" hreflang="en" aria-current="true">EN</a>
+        <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+          <a href="index.html" hreflang="es" lang="es" aria-current="true">ES</a>
           <span class="lang-sep" aria-hidden="true">/</span>
-          <a href="es/index.html" hreflang="es">ES</a>
+          <a href="en/index.html" hreflang="en" lang="en">EN</a>
         </div>
         <span class="controls-divider" aria-hidden="true"></span>
-        <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
+        <label for="theme-toggle" class="theme-switch" title="Cambiar tema de color" aria-label="Cambiar tema de color">
           <span class="theme-switch-knob" aria-hidden="true"></span>
           <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
         </label>
       </div>
 
       <label for="menu-toggle" class="label menu-toggle-btn">
-        <span class="label-open">Menu</span>
-        <span class="label-close">Close</span>
+        <span class="label-open">Menú</span>
+        <span class="label-close">Cerrar</span>
       </label>
     </div>
 
     <div class="mobile-nav">
       <div class="container mobile-nav-inner">
-        <nav class="mobile-nav-links" aria-label="Mobile">
-          <a href="index.html" aria-current="page">Home</a>
-          <a href="pages/work.html">Work</a>
-          <a href="pages/about.html">About</a>
-          <a href="pages/contact.html">Contact</a>
+        <nav class="mobile-nav-links" aria-label="Móvil">
+          <a href="index.html" aria-current="page">Inicio</a>
+          <a href="pages/work.html">Proyectos</a>
+          <a href="pages/about.html">Sobre mí</a>
+          <a href="pages/contact.html">Contacto</a>
         </nav>
         <div class="mobile-nav-controls">
-          <div class="lang-switch" role="group" aria-label="Switch language">
-          <a href="index.html" hreflang="en" aria-current="true">EN</a>
-          <span class="lang-sep" aria-hidden="true">/</span>
-          <a href="es/index.html" hreflang="es">ES</a>
-        </div>
-          <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
-          <span class="theme-switch-knob" aria-hidden="true"></span>
-          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
-        </label>
+          <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+            <a href="index.html" hreflang="es" lang="es" aria-current="true">ES</a>
+            <span class="lang-sep" aria-hidden="true">/</span>
+            <a href="en/index.html" hreflang="en" lang="en">EN</a>
+          </div>
+          <label for="theme-toggle" class="theme-switch" title="Cambiar tema de color" aria-label="Cambiar tema de color">
+            <span class="theme-switch-knob" aria-hidden="true"></span>
+            <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+          </label>
         </div>
       </div>
     </div>
   </header>
 
-  <main class="site-main">
+  <main id="contenido" class="site-main">
     <!-- Hero -->
     <section class="hero">
       <div class="container">
-    <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <ol class="label">
-        <li>
-          <span aria-current="page">Home</span>
-        </li>
-      </ol>
-    </nav>
         <div class="hero-grid">
           <div>
-            <p class="label">UX/UI &amp; Product Designer</p>
+            <p class="label">Diseñadora UX/UI y de Producto</p>
             <h1 class="hero-title">Romi<span class="accent-dot">.</span></h1>
-            <p class="hero-headline">I design thoughtful digital experiences where UX, visual design and technology meet.</p>
-            <p class="hero-intro">Generalist designer working across research, interaction, interface and design systems — with enough front-end fluency to build the bridge to engineering.</p>
+            <p class="hero-headline">Diseño experiencias digitales cuidadas, donde se encuentran la experiencia de usuario, el diseño visual y la tecnología.</p>
+            <p class="hero-intro">Diseñadora generalista: trabajo en investigación, interacción, interfaz y sistemas de diseño, con la fluidez en front-end necesaria para tender el puente hacia ingeniería.</p>
           </div>
 
           <figure>
             <div class="image-frame">
-              <div class="image-placeholder" role="img" aria-label="Portrait of Romi — placeholder, replace with your own photo">
+              <div class="image-placeholder" role="img" aria-label="Retrato de Romi — marcador de posición, reemplazar por tu propia foto">
                 <span class="image-placeholder-icon" aria-hidden="true">↑</span>
-                <span class="label">[ADD HERO PHOTO]</span>
+                <span class="label">[AGREGAR FOTO PRINCIPAL]</span>
               </div>
             </div>
           </figure>
@@ -109,136 +114,138 @@
 
         <div class="hero-actions">
           <a href="pages/work.html" class="hero-cta">
-            View selected work
+            Ver proyectos seleccionados
             <span class="arrow" aria-hidden="true">→</span>
           </a>
-          <span class="label scroll-hint">Scroll <span aria-hidden="true">↓</span></span>
+          <span class="label scroll-hint" aria-hidden="true">Desplazar <span>↓</span></span>
         </div>
       </div>
     </section>
 
-    <!-- Selected work -->
-    <section id="work" class="section-band">
+    <!-- Proyectos seleccionados -->
+    <section id="proyectos" class="section-band" aria-labelledby="proyectos-titulo">
       <div class="container">
         <div class="section-heading-row">
-          <h2 class="section-title-lg">Selected work</h2>
-          <p class="label">Three projects, three ways of thinking about a product.</p>
+          <h2 id="proyectos-titulo" class="section-title-lg">Proyectos seleccionados</h2>
+          <p class="label">Tres proyectos, tres formas de pensar un producto.</p>
         </div>
+
         <div class="projects-stack">
-        <article class="project-card project-card--left">
-          <a href="pages/ecolors.html" class="project-card-link">
-            <div class="project-card-meta">
-              <span class="label">01</span>
-              <span class="label">[ADD YEAR]</span>
-            </div>
-
-            <div class="project-card-media">
-              <img src="assets/images/ecolors.jpg" alt="eColors — Product Design / UX-UI / E-commerce" width="1600" height="1104" loading="eager">
-              <div class="project-card-hover" aria-hidden="true">
-                <span class="project-card-badge">View project</span>
+          <article class="project-card project-card--left">
+            <a href="pages/ecolors.html" class="project-card-link">
+              <div class="project-card-meta">
+                <span class="label">01</span>
+                <span class="label">[AGREGAR AÑO]</span>
               </div>
-            </div>
 
-            <div class="project-card-info">
-              <div>
-                <h3 class="project-card-title">eColors</h3>
-                <p class="project-card-desc">A SaaS e-commerce platform for paint stores: product management, branding and online sales, including tintometric products and colour configuration.</p>
+              <div class="project-card-media">
+                <img src="assets/images/ecolors.jpg" alt="eColors — Diseño de producto, UX/UI y e-commerce" width="1600" height="1104" loading="lazy" decoding="async">
+                <div class="project-card-hover" aria-hidden="true">
+                  <span class="project-card-badge">Ver proyecto</span>
+                </div>
               </div>
-              <p class="label project-card-cat">Product Design / UX-UI / E-commerce</p>
-            </div>
-          </a>
-        </article>
 
-        <article class="project-card project-card--right">
-          <a href="pages/rainbow.html" class="project-card-link">
-            <div class="project-card-meta">
-              <span class="label">02</span>
-              <span class="label">[ADD YEAR]</span>
-            </div>
-
-            <div class="project-card-media">
-              <img src="assets/images/rainbow.jpg" alt="Rainbow — UX-UI / E-commerce" width="1600" height="1104" loading="lazy">
-              <div class="project-card-hover" aria-hidden="true">
-                <span class="project-card-badge">View project</span>
+              <div class="project-card-info">
+                <div>
+                  <h3 class="project-card-title">eColors</h3>
+                  <p class="project-card-desc">Plataforma SaaS de e-commerce para pinturerías: gestión de productos, marca y ventas online, incluyendo productos tintométricos y configuración de color.</p>
+                </div>
+                <p class="label project-card-cat">Diseño de producto / UX-UI / E-commerce</p>
               </div>
-            </div>
+            </a>
+          </article>
 
-            <div class="project-card-info">
-              <div>
-                <h3 class="project-card-title">Rainbow</h3>
-                <p class="project-card-desc">A fashion resale platform for children's clothing, designed around fast browsing, trust and short buying sessions.</p>
+          <article class="project-card project-card--right">
+            <a href="pages/rainbow.html" class="project-card-link">
+              <div class="project-card-meta">
+                <span class="label">02</span>
+                <span class="label">[AGREGAR AÑO]</span>
               </div>
-              <p class="label project-card-cat">UX-UI / E-commerce</p>
-            </div>
-          </a>
-        </article>
 
-        <article class="project-card project-card--left">
-          <a href="pages/golden-cookies.html" class="project-card-link">
-            <div class="project-card-meta">
-              <span class="label">03</span>
-              <span class="label">[ADD YEAR]</span>
-            </div>
-
-            <div class="project-card-media">
-              <img src="assets/images/golden-cookies.jpg" alt="Golden Cookies — Branding / Visual Identity / UI" width="1600" height="1104" loading="lazy">
-              <div class="project-card-hover" aria-hidden="true">
-                <span class="project-card-badge">View project</span>
+              <div class="project-card-media">
+                <img src="assets/images/rainbow.jpg" alt="Rainbow — UX-UI y e-commerce" width="1600" height="1104" loading="lazy" decoding="async">
+                <div class="project-card-hover" aria-hidden="true">
+                  <span class="project-card-badge">Ver proyecto</span>
+                </div>
               </div>
-            </div>
 
-            <div class="project-card-info">
-              <div>
-                <h3 class="project-card-title">Golden Cookies</h3>
-                <p class="project-card-desc">A visual identity for an artisan cookie brand, extended into packaging and a small digital system.</p>
+              <div class="project-card-info">
+                <div>
+                  <h3 class="project-card-title">Rainbow</h3>
+                  <p class="project-card-desc">Plataforma de reventa de ropa infantil, pensada para una navegación ágil, la confianza y sesiones de compra cortas.</p>
+                </div>
+                <p class="label project-card-cat">UX-UI / E-commerce</p>
               </div>
-              <p class="label project-card-cat">Branding / Visual Identity / UI</p>
-            </div>
-          </a>
-        </article>
+            </a>
+          </article>
+
+          <article class="project-card project-card--left">
+            <a href="pages/golden-cookies.html" class="project-card-link">
+              <div class="project-card-meta">
+                <span class="label">03</span>
+                <span class="label">[AGREGAR AÑO]</span>
+              </div>
+
+              <div class="project-card-media">
+                <img src="assets/images/golden-cookies.jpg" alt="Golden Cookies — Branding, identidad visual y UI" width="1600" height="1104" loading="lazy" decoding="async">
+                <div class="project-card-hover" aria-hidden="true">
+                  <span class="project-card-badge">Ver proyecto</span>
+                </div>
+              </div>
+
+              <div class="project-card-info">
+                <div>
+                  <h3 class="project-card-title">Golden Cookies</h3>
+                  <p class="project-card-desc">Identidad visual para una marca de galletas artesanales, extendida a packaging y a un pequeño sistema digital.</p>
+                </div>
+                <p class="label project-card-cat">Branding / Identidad visual / UI</p>
+              </div>
+            </a>
+          </article>
         </div>
-        <a href="pages/work.html" class="link-underline view-all-link">All projects →</a>
+
+        <a href="pages/work.html" class="link-underline view-all-link">Todos los proyectos →</a>
       </div>
     </section>
 
-    <!-- Approach -->
-    <section class="section-band">
+    <!-- Enfoque -->
+    <section class="section-band" aria-labelledby="enfoque-titulo">
       <div class="container">
-        <p class="label">How I work</p>
-        <p class="section-lead-display">Good design is not only what the final interface looks like. It is how the designer thinks.</p>
+        <p id="enfoque-titulo" class="label">Cómo trabajo</p>
+        <p class="section-lead-display">El buen diseño no es solo cómo se ve la interfaz final. Es cómo piensa quien diseña.</p>
         <ol class="approach-grid">
           <li class="approach-card">
             <span class="label">01</span>
-            <h3>Understand</h3>
-            <p>Research, context and constraints before pixels. I look for evidence, not opinions.</p>
+            <h3>Comprender</h3>
+            <p>Investigación, contexto y restricciones antes que píxeles. Busco evidencia, no opiniones.</p>
           </li>
           <li class="approach-card">
             <span class="label">02</span>
-            <h3>Structure</h3>
-            <p>Information architecture, flows and states. The invisible layer that makes products feel obvious.</p>
+            <h3>Estructurar</h3>
+            <p>Arquitectura de información, flujos y estados. La capa invisible que hace que un producto resulte obvio.</p>
           </li>
           <li class="approach-card">
             <span class="label">03</span>
-            <h3>Design</h3>
-            <p>Interface, systems and motion. Consistent components, deliberate hierarchy, refined detail.</p>
+            <h3>Diseñar</h3>
+            <p>Interfaz, sistemas y movimiento. Componentes consistentes, jerarquía deliberada y detalle refinado.</p>
           </li>
           <li class="approach-card">
             <span class="label">04</span>
-            <h3>Build with</h3>
-            <p>I design with implementation in mind and hand off in the language developers use.</p>
+            <h3>Construir en equipo</h3>
+            <p>Diseño pensando en la implementación y entrego en el lenguaje que usan los desarrolladores.</p>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- About teaser -->
-    <section class="section-band">
+    <!-- Sobre mí -->
+    <section class="section-band" aria-labelledby="sobre-mi-titulo">
       <div class="container about-teaser">
         <div>
-          <p class="label">A bit about me</p>
-          <p class="about-teaser-text">I'm Romi. I design digital products end to end: I research, structure, prototype and design interfaces — and I care about how they get built. My background is visual, my method is systematic.</p>
+          <p id="sobre-mi-titulo" class="label">Un poco sobre mí</p>
+          <p class="about-teaser-text">Soy Romi. Diseño productos digitales de principio a fin: investigo, estructuro, prototipo y diseño interfaces, y me importa cómo se construyen. Mi formación es visual; mi método, sistemático.</p>
         </div>
-        <a href="pages/about.html" class="link-underline text-sm">About →</a>
+        <a href="pages/about.html" class="link-underline text-sm">Sobre mí →</a>
       </div>
     </section>
   </main>
@@ -248,50 +255,50 @@
       <div class="footer-grid">
         <div>
           <p class="footer-brand">Romi<span class="accent-dot">.</span></p>
-          <p class="label mt-3">UX/UI Designer</p>
+          <p class="label mt-3">Diseñadora UX/UI</p>
         </div>
 
-        <nav class="footer-nav" aria-label="Footer">
-          <p class="label">Navigation</p>
-          <a href="index.html" class="link-underline">Home</a>
-          <a href="pages/work.html" class="link-underline">Work</a>
-          <a href="pages/about.html" class="link-underline">About</a>
-          <a href="pages/contact.html" class="link-underline">Contact</a>
+        <nav class="footer-nav" aria-label="Pie de página">
+          <p class="label">Navegación</p>
+          <a href="index.html" class="link-underline">Inicio</a>
+          <a href="pages/work.html" class="link-underline">Proyectos</a>
+          <a href="pages/about.html" class="link-underline">Sobre mí</a>
+          <a href="pages/contact.html" class="link-underline">Contacto</a>
         </nav>
 
         <div class="footer-social">
-          <p class="label">Social</p>
+          <p class="label">Redes</p>
           <ul>
-            <li><a href="[ADD LINKEDIN URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="LinkedIn (opens in a new tab)">LinkedIn</a></li>
-            <li><a href="[ADD BEHANCE URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="Behance (opens in a new tab)">Behance</a></li>
-            <li><a href="[ADD GITHUB URL]" class="link-underline" target="_blank" rel="noreferrer" aria-label="GitHub (opens in a new tab)">GitHub</a></li>
-            <li><a href="mailto:[ADD EMAIL ADDRESS]" class="link-underline" aria-label="Email — Gmail">Gmail</a></li>
+            <li><a href="[AGREGAR URL DE LINKEDIN]" class="link-underline" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (se abre en una pestaña nueva)">LinkedIn</a></li>
+            <li><a href="[AGREGAR URL DE BEHANCE]" class="link-underline" target="_blank" rel="noopener noreferrer" aria-label="Behance (se abre en una pestaña nueva)">Behance</a></li>
+            <li><a href="[AGREGAR URL DE GITHUB]" class="link-underline" target="_blank" rel="noopener noreferrer" aria-label="GitHub (se abre en una pestaña nueva)">GitHub</a></li>
+            <li><a href="mailto:[AGREGAR CORREO ELECTRÓNICO]" class="link-underline" aria-label="Correo electrónico — Gmail">Gmail</a></li>
           </ul>
         </div>
 
         <div class="footer-controls">
           <div>
-            <p class="label">Language</p>
-            <div class="lang-switch" role="group" aria-label="Switch language">
-          <a href="index.html" hreflang="en" aria-current="true">EN</a>
-          <span class="lang-sep" aria-hidden="true">/</span>
-          <a href="es/index.html" hreflang="es">ES</a>
-        </div>
+            <p class="label">Idioma</p>
+            <div class="lang-switch" role="group" aria-label="Cambiar idioma">
+              <a href="index.html" hreflang="es" lang="es" aria-current="true">ES</a>
+              <span class="lang-sep" aria-hidden="true">/</span>
+              <a href="en/index.html" hreflang="en" lang="en">EN</a>
+            </div>
           </div>
           <div>
-            <p class="label">Theme</p>
-            <label for="theme-toggle" class="theme-switch" title="Toggle colour theme" aria-label="Toggle colour theme">
-          <span class="theme-switch-knob" aria-hidden="true"></span>
-          <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
-        </label>
+            <p class="label">Tema</p>
+            <label for="theme-toggle" class="theme-switch" title="Cambiar tema de color" aria-label="Cambiar tema de color">
+              <span class="theme-switch-knob" aria-hidden="true"></span>
+              <span class="theme-switch-icons" aria-hidden="true"><span>☀</span><span>☾</span></span>
+            </label>
           </div>
         </div>
       </div>
 
-      <p class="label footer-copy">© 2026 Romi — All rights reserved.</p>
+      <p class="label footer-copy">© 2026 Romi — Todos los derechos reservados.</p>
     </div>
   </footer>
 
-  <a href="#top" class="scroll-top" aria-label="Back to top">↑</a>
+  <a href="#top" class="scroll-top" aria-label="Volver arriba">↑</a>
 </body>
 </html>
