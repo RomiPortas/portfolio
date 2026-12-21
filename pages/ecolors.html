@@ -3,6 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    try {
+      if (localStorage.getItem('portfolio-theme') === 'dark') {
+        document.documentElement.dataset.theme = 'dark';
+      }
+    } catch (error) {}
+  </script>
+  <script src="../assets/js/theme.js" defer></script>
 
   <title>eColors — Caso de estudio UX/UI | Romi</title>
   <meta name="description" content="Caso de estudio de eColors: diseño UX/UI y evolución de una plataforma de ecommerce para el sector de pinturas.">

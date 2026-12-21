@@ -43,7 +43,8 @@
 }
 
 /* Paleta oscura deliberada — se activa solo con CSS mediante el checkbox #theme-toggle */
-:root:has(#theme-toggle:checked) {
+:root:has(#theme-toggle:checked),
+:root[data-theme="dark"] {
   color-scheme: dark;
 
   --background: oklch(0.19 0.024 12);
