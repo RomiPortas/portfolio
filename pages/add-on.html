@@ -128,7 +128,7 @@
         <p class="case-summary">Una herramienta integrada al ecosistema de eColors que permite explorar colecciones, seleccionar y comparar colores de pintura y visualizar alternativas en distintos ambientes e iluminaciones.</p>
 
         <div class="case-cover">
-          <img src="../assets/images/add-on.png" alt="Imagen pendiente de reemplazo para Add-on" width="1600" height="1104">
+          <img src="../assets/images/add-on.png" alt="Imagen del add-on" width="1600" height="1104">
         </div>
       </div>
     </header>
@@ -207,6 +207,10 @@
                   <li>AI-assisted Design</li>
                 </ul>
               </dd>
+            </div>
+            <div>
+              <dt class="label">Estado del proyecto</dt>
+              <dd>Propuesta de producto diseñada en Figma y documentada funcionalmente. El proyecto contempla su futura integración al ecommerce de eColors, actualmente no se encuentra implementado en producción.</dd>
             </div>
           </dl>
         </section>
@@ -401,6 +405,23 @@
               </div>
             </li>
           </ul>
+          <div class="product-definition-detail">
+            <p>A partir de la investigación y el benchmark, definí un alcance inicial enfocado en resolver las principales necesidades de exploración, comparación y visualización de colores.</p>
+
+            <h3>Funcionalidades priorizadas</h3>
+            <ul>
+              <li>Exploración de colecciones, familias y tirillas de colores.</li>
+              <li>Búsqueda por nombre o código.</li>
+              <li>Selección y comparación de colores.</li>
+              <li>Exploración de tonalidades similares.</li>
+              <li>Visualización de colores en ambientes con distintas condiciones de iluminación.</li>
+              <li>Conservación del color seleccionado para continuar con la experiencia de compra.</li>
+            </ul>
+
+            <h3>Definición del alcance</h3>
+            <p>La primera propuesta se centró en construir la experiencia de exploración y selección del color. Funcionalidades posteriores relacionadas con la configuración del producto, cantidades y carrito quedaron fuera del alcance de esta etapa.</p>
+            <p>Esta delimitación permitió concentrar el diseño en las funcionalidades centrales de la herramienta.</p>
+          </div>
         </section>
 
         <!-- 06 Solution -->
@@ -547,20 +568,65 @@
             <span class="label">08</span>
             <h2>Flujos y prototipado</h2>
           </header>
-          <ul class="prototype-grid">
-            <li class="prototype-card">
-              <div class="prototype-placeholder">
-                <span class="label"><img src="../assets/images/add-on-rueda.png" alt="Prototipo del recorrido de exploración y selección de colores"></span>
-              </div>
-              <p>Exploración y selección de familia</p>
-            </li>
-            <li class="prototype-card">
-              <div class="prototype-placeholder">
-                <span class="label"><img src="../assets/images/add-on.png" alt="Prototipo del visualizador de colores en ambientes e iluminaciones"></span>
-              </div>
-              <p>Visualización de tirillas de colores</p>
-            </li>
-          </ul>
+          <div class="user-journey">
+            <h3>Recorrido principal del usuario</h3>
+            <div class="prototype-grid">
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-1.png" alt="Paso 1 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">01</p>
+                  <p>Explorar las colecciones de colores disponibles</p>
+                </figcaption>
+              </figure>
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-2.png" alt="Paso 2 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">02</p>
+                  <p>Selección de familia de colores</p>
+                </figcaption>
+              </figure>
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-3.png" alt="Paso 3 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">03</p>
+                  <p>Exploración de tirillas de colores pertenecientes a la familia seleccionada</p>
+                </figcaption>
+              </figure>
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-4.png" alt="Paso 4 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">04</p>
+                  <p>Información sobre el color seleccionado</p>
+                </figcaption>
+              </figure>
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-5.png" alt="Paso 5 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">05</p>
+                  <p>Visualizar el color en un ambiente y probar diferentes condiciones de iluminación</p>
+                </figcaption>
+              </figure>
+              <figure class="prototype-card">
+                <div class="prototype-placeholder">
+                  <span class="label"><img src="../assets/images/paso-6.png" alt="Paso 6 del recorrido principal del usuario"></span>
+                </div>
+                <figcaption>
+                  <p class="label">06</p>
+                  <p>Confirmar la selección y regresar al ecommerce con el color elegido</p>
+                </figcaption>
+              </figure>
+            </div>
+          </div>
         </section>
 
         <!-- 09 Results -->
@@ -569,7 +635,7 @@
             <span class="label">09</span>
             <h2>Resultados</h2>
           </header>
-          <p class="max-w-xl muted">El proceso dio lugar a una propuesta de herramienta digital para explorar, comparar y visualizar colores de pintura. A partir de la definición del producto, se desarrollaron los flujos, wireframes, prototipos y el sistema de interfaz necesarios para representar la experiencia e integrarla conceptualmente al ecommerce de eColors.</p>
+          <p class="case-section-intro muted">El proceso dio lugar a una propuesta de producto definida funcionalmente y diseñada en Figma, con una experiencia que integra exploración, comparación y visualización de colores. <br><br>Como resultado desarrollé la arquitectura de información, los flujos principales, wireframes, prototipos interactivos y un sistema de interfaz con componentes y estados documentados. <br><br>La propuesta establece una base para una futura integración al ecommerce de eColors y permite evaluar la experiencia antes de avanzar hacia su implementación.</p>
           <div class="results-stack">
             <div class="result-placeholder">
               <span class="label"><img src="../assets/images/add-on-colecciones.png" alt="Interfaz de exploración de colecciones y familias de colores"></span>
